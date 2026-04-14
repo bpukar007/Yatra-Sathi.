@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Passenger Dashboard | YATRA SATHI</title>
+    <link rel="stylesheet" href="styles.css" />
+    <link
+      rel="stylesheet"
+      href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css"
+      integrity="sha256-p4NxAoJBhIIN+hmNHrzRCf9tD/miZyoHS5obTRR9BMY="
+      crossorigin=""
+    />
+  </head>
+  <body data-page="passenger-dashboard">
+    <main class="page container">
+      <header class="topbar">
+        <div class="brand">
+          <div class="brand-badge"></div>
+          <div>
+            <h2>YATRA SATHI</h2>
+            <div class="motto">"The Travel Companion"</div>
+          </div>
+        </div>
+        <div class="controls">
+          <select id="language-switcher" aria-label="Language switcher">
+            <option value="ne">नेपाली</option>
+            <option value="hi">हिंदी</option>
+            <option value="bn">বাংলা</option>
+            <option value="ta">தமிழ்</option>
+            <option value="ur">اردو</option>
+            <option value="en">English</option>
+          </select>
+          <button id="theme-toggle" class="theme-toggle" type="button">🌙</button>
+        </div>
+      </header>
+
+      <section class="grid-2">
+        <article class="card">
+          <h3 data-i18n="passenger.routeSearch">Route Search</h3>
+          <label for="route-search" data-i18n="passenger.searchLabel">Origin or destination</label>
+          <input id="route-search" type="text" data-i18n-placeholder="passenger.searchPlaceholder" />
+          <ul id="route-results" class="list" aria-live="polite"></ul>
+        </article>
+
+        <article class="card">
+          <h3 data-i18n="passenger.eta">Estimated Arrival Time</h3>
+          <ul id="eta-list" class="list"></ul>
+          <div id="notif-box" class="alert" aria-live="polite"></div>
+        </article>
+      </section>
+
+      <section class="grid-2" style="margin-top: 1rem">
+        <article class="card">
+          <h3 data-i18n="passenger.stopSelector">Stop Selector</h3>
+          <label for="boarding-stop" data-i18n="passenger.boardingStop">Boarding stop</label>
+          <select id="boarding-stop"></select>
+          <label for="alighting-stop" data-i18n="passenger.alightingStop">Alighting stop</label>
+          <select id="alighting-stop"></select>
+          <div class="footer-nav">
+            <button id="save-favorite" class="btn btn-primary" type="button" data-i18n="passenger.saveFavorite">
+              Save Favorite
+            </button>
+            <button id="share-ride" class="btn btn-outline" type="button" data-i18n="passenger.shareRide">
+              Ride with Friends
+            </button>
+          </div>
+          <p id="share-output" class="muted"></p>
+          <h4 data-i18n="passenger.favorites">Favorites</h4>
+          <ul id="favorites-list" class="list"></ul>
+        </article>
+
+        <article class="card">
+          <h3 data-i18n="passenger.map">Map View</h3>
+          <div id="passenger-map" class="map" aria-label="Passenger map"></div>
+        </article>
+      </section>
+      <div class="footer-nav">
+        <a href="index.html" class="btn btn-outline" data-i18n="common.backHome">Back to Home</a>
+      </div>
+    </main>
+    <script
+      src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"
+      integrity="sha256-20nQCchB9co0qIjJZRGuk2/Z9VM+kNiyxNV1lvTlZBo="
+      crossorigin=""
+    ></script>
+    <script src="mock-data.js"></script>
+    <script src="script.js"></script>
+  </body>
+</html>

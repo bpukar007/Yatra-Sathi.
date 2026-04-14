@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Driver Login | YATRA SATHI</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body data-page="driver-login">
+    <main class="page container">
+      <header class="topbar">
+        <div class="brand">
+          <div class="brand-badge"></div>
+          <div>
+            <h2>YATRA SATHI</h2>
+            <div class="motto">"The Travel Companion"</div>
+          </div>
+        </div>
+        <div class="controls">
+          <select id="language-switcher" aria-label="Language switcher">
+            <option value="ne">नेपाली</option>
+            <option value="hi">हिंदी</option>
+            <option value="bn">বাংলা</option>
+            <option value="ta">தமிழ்</option>
+            <option value="ur">اردو</option>
+            <option value="en">English</option>
+          </select>
+          <button id="theme-toggle" class="theme-toggle" type="button">🌙</button>
+        </div>
+      </header>
+
+      <section class="card" aria-labelledby="driver-login-title">
+        <h2 id="driver-login-title" data-i18n="login.driverTitle">Driver Login</h2>
+        <form id="driver-login-form">
+          <label for="driver-username" data-i18n="login.username">Username</label>
+          <input id="driver-username" type="text" required />
+          <label for="driver-password" data-i18n="login.password">Password</label>
+          <input id="driver-password" type="password" required />
+          <button class="btn btn-primary" type="submit" data-i18n="login.loginBtn">Login</button>
+        </form>
+        <div class="footer-nav">
+          <a class="btn btn-outline" href="index.html" data-i18n="common.backHome">Back to Home</a>
+        </div>
+      </section>
+    </main>
+    <script src="mock-data.js"></script>
+    <script src="script.js"></script>
+  </body>
+</html>

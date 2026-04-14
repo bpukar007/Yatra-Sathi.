@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>YATRA SATHI | The Travel Companion</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body data-page="landing">
+    <div id="splash-screen" class="splash" aria-label="Intro animation">
+      <div class="splash-content">
+        <div class="splash-logo" role="img" aria-label="Yatra Sathi logo"></div>
+        <h1>YATRA SATHI</h1>
+        <p>"The Travel Companion"</p>
+      </div>
+    </div>
+
+    <main class="page container">
+      <header class="topbar">
+        <div class="brand">
+          <div class="brand-badge" aria-hidden="true"></div>
+          <div>
+            <h1>YATRA SATHI</h1>
+            <div class="motto">"The Travel Companion"</div>
+          </div>
+        </div>
+        <div class="controls">
+          <select id="language-switcher" aria-label="Language switcher">
+            <option value="ne">नेपाली</option>
+            <option value="hi">हिंदी</option>
+            <option value="bn">বাংলা</option>
+            <option value="ta">தமிழ்</option>
+            <option value="ur">اردو</option>
+            <option value="en">English</option>
+          </select>
+          <button id="theme-toggle" class="theme-toggle" type="button">🌙</button>
+        </div>
+      </header>
+
+      <section class="hero card" aria-labelledby="landing-question">
+        <h2 id="landing-question" data-i18n="landing.question">Are you a Driver or Passenger?</h2>
+        <p class="muted" data-i18n="landing.subtext">Choose your role to continue.</p>
+
+       <div class="landing-choices">
+  <article class="choice-card">
+    <div class="hover-visual driver-visual" aria-hidden="true">
+      <img src="assets/driver.jpg" alt="Bus Driver" class="hover-image" />
+    </div>
+    <a class="btn btn-primary" href="driver-login.html" data-i18n="landing.driver">
+      Driver
+    </a>
+  </article>
+  <article class="choice-card">
+    <div class="hover-visual passenger-visual" aria-hidden="true">
+      <img src="assets/passenger.jpg" alt="Passenger" class="hover-image" />
+    </div>
+    <a class="btn btn-primary" href="passenger-login.html" data-i18n="landing.passenger">
+      Passenger
+    </a>
+  </article>
+</div>
+      </section>
+    </main>
+    <script src="mock-data.js"></script>
+    <script src="script.js"></script>
+  </body>
+</html>
